@@ -1,3 +1,5 @@
+繁中討論群：https://discord.gg/epKAhCpd7c
+
 # AbyssMod
 
 ドットアビスX（DMM Game Player 版）繁體中文漢化 MOD。
